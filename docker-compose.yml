@@ -1,0 +1,13 @@
+services:
+  db:
+    build: ./db
+    environment:
+      POSTGRES_USER: kamino
+      POSTGRES_PASSWORD: kamino      # solo desarrollo local
+      POSTGRES_DB: kamino
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db:/kamino-db:ro
+volumes:
+  pgdata:

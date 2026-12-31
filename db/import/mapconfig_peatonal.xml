@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Red PEATONAL: excluye autopistas y vías sin acceso a pie por tipo de highway -->
+<configuration>
+  <tag_name name="highway" id="1">
+    <tag_value name="primary" id="101" priority="1.0" />
+    <tag_value name="primary_link" id="102" priority="1.0" />
+    <tag_value name="secondary" id="103" priority="1.0" />
+    <tag_value name="secondary_link" id="104" priority="1.0" />
+    <tag_value name="tertiary" id="105" priority="1.0" />
+    <tag_value name="tertiary_link" id="106" priority="1.0" />
+    <tag_value name="unclassified" id="107" priority="1.0" />
+    <tag_value name="residential" id="108" priority="1.0" />
+    <tag_value name="living_street" id="109" priority="1.0" />
+    <tag_value name="service" id="110" priority="1.0" />
+    <tag_value name="pedestrian" id="111" priority="1.0" />
+    <tag_value name="footway" id="112" priority="1.0" />
+    <tag_value name="path" id="113" priority="1.0" />
+    <tag_value name="steps" id="114" priority="1.0" />
+    <tag_value name="track" id="115" priority="1.0" />
+    <tag_value name="cycleway" id="116" priority="1.0" />
+  </tag_name>
+</configuration>
